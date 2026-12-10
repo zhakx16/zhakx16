@@ -1,5 +1,7 @@
 # Zakaria Filali — Zak Lord
 
+<img align="right" width="170" height="170" src="avatar.jpg" alt="Zakaria Filali (Zak Lord)">
+
 <div align="left">
 
 **Multimedia & Customer Service Specialist · Developer · Creator**
